@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskBuddy | Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>📝 TaskBuddy</h1>
+            <p>Plan your day. Complete your goals.</p>
+        </header>
+
+        <section class="progress-card">
+            <h2>My Progress</h2>
+
+            <div class="stats">
+                <div class="stat">
+                    <h3 id="totalTasks">0</h3>
+                    <p>Total Tasks</p>
+                </div>
+
+                <div class="stat">
+                    <h3 id="completedTasks">0</h3>
+                    <p>Completed</p>
+                </div>
+
+                <div class="stat">
+                    <h3 id="pendingTasks">0</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <p id="progressText">0% Completed</p>
+        </section>
+
+        <section class="task-card">
+            <h2>My Tasks</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                    maxlength="150"
+                    required
+                >
+                <button type="submit" id="addBtn">+ Add Task</button>
+            </form>
+
+            <div class="filters">
+                <button type="button" class="filter active"
+                    data-filter="all">All</button>
+
+                <button type="button" class="filter"
+                    data-filter="pending">Pending</button>
+
+                <button type="button" class="filter"
+                    data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">No tasks yet. Add your first task!</p>
+        </section>
+
+        <footer>
+            <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
